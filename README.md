@@ -9,6 +9,16 @@
 
 ---
 
+## روابط الموقع والسياسات
+
+- الموقع الرسمي: https://meeeemooo120.github.io/tikfollow-manager/
+- سياسة الخصوصية: https://meeeemooo120.github.io/tikfollow-manager/privacy.html
+- شروط الخدمة: https://meeeemooo120.github.io/tikfollow-manager/terms.html
+- المستودع على GitHub: https://github.com/meeeemooo120/tikfollow-manager
+- الإصدار 2.0.0 (المثبّت والحزمة المحمولة): https://github.com/meeeemooo120/tikfollow-manager/releases/tag/v2.0.0
+
+---
+
 ## الالتزام بسياسة التكامل الرسمي
 
 - لا يوجد أي **Browser Automation** أو محاكاة للمتصفح، ولا تجاوز لـ CAPTCHA أو حدود المنصة أو استخدام واجهات خاصة غير موثقة.
