@@ -1,0 +1,4 @@
+# TikFollow Manager - development & build dependencies
+-r requirements.txt
+pytest>=8.0,<10
+pyinstaller>=6.6,<7

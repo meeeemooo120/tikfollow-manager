@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+*.exe
+
+# Local databases / logs (real data lives in %LOCALAPPDATA%\TikFollowManager)
+*.db
+*.db-journal
+*.sqlite3
+logs/
+
+# Editors
+.idea/
+.vscode/

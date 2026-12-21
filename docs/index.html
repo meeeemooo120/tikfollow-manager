@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TikFollow Manager — Local Windows desktop manager for TikTok follow-back discovery and queues</title>
+  <meta name="description" content="TikFollow Manager is a local Windows desktop application for discovering follow-back candidates, scoring accounts, managing follow/unfollow queues and keeping an auditable operation log.">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="mark">T</span> TikFollow Manager</a>
+      <nav class="site" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Windows 10 / 11 · Local-only · v2.0.0</span>
+        <h1>Organize your TikTok follow-back discovery and queues — locally.</h1>
+        <p class="lead">
+          TikFollow Manager is a desktop application for Windows that helps creators
+          discover follow-back accounts from authorized local data files, classify and
+          score them, prepare follow / unfollow queues, and maintain a complete,
+          auditable operation log. All data stays on your own computer.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3>Local discovery</h3>
+            <p>Imports accounts from CSV, JSON or JSONL files you choose. No browser automation, no CAPTCHA bypass, no private APIs.</p>
+          </div>
+          <div class="card">
+            <h3>Transparent scoring</h3>
+            <p>Accounts are classified and scored 0–100 from available public fields only; missing data is never invented.</p>
+          </div>
+          <div class="card">
+            <h3>Auditable queues</h3>
+            <p>Follow / Unfollow queues with conflict rules, cancellation, retry and an append-only transition history.</p>
+          </div>
+          <div class="card">
+            <h3>Official connector</h3>
+            <p>Optional TikTok Login Kit for Desktop (OAuth 2.0 + PKCE) and Display API, reading only the authorized user's own profile.</p>
+          </div>
+          <div class="card">
+            <h3>Backup &amp; export</h3>
+            <p>One-click SQLite backups with validated restore and safety copies, plus CSV / JSON exports of accounts and operations.</p>
+          </div>
+          <div class="card">
+            <h3>Arabic &amp; English</h3>
+            <p>Full right-to-left Arabic and left-to-right English interface that switches instantly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>What the app does — and what it does not do</h2>
+        <div class="callout">
+          <strong>Honest scope:</strong> TikTok's official APIs do not offer account discovery or
+          follow / unfollow execution. TikFollow Manager keeps those operations in an
+          <em>Unsupported</em> state and never marks anything as completed without verified
+          official authorization. Manual opening of a profile page is a normal browser
+          action and is never recorded as a follow or unfollow.
+        </div>
+        <ul>
+          <li><strong>Never stores TikTok passwords.</strong> OAuth tokens and the Client Secret live in Windows Credential Manager.</li>
+          <li><strong>No automation.</strong> No Selenium, Playwright, headless browser, CAPTCHA solving or undocumented endpoints.</li>
+          <li><strong>Local data.</strong> Database, backups, exports and logs stay under <code>%LOCALAPPDATA%\TikFollowManager</code>.</li>
+        </ul>
+
+        <h2>Official TikTok integration</h2>
+        <p>
+          The optional official connector uses only documented endpoints: Login Kit for Desktop
+          (<code>www.tiktok.com/v2/auth/authorize/</code>, <code>open.tiktokapis.com/v2/oauth/token/</code>,
+          <code>open.tiktokapis.com/v2/oauth/revoke/</code>) and the Display API
+          (<code>GET open.tiktokapis.com/v2/user/info/</code>). After OAuth consent with the
+          <code>user.info.basic</code> scope, the app can read the authorized user's own profile
+          only.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 TikFollow Manager · Not affiliated with or endorsed by TikTok.</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Service</a> ·
+        <a href="mailto:meeemooo120@gmail.com">Contact</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

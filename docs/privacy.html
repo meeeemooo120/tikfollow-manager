@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — TikFollow Manager</title>
+  <meta name="description" content="Privacy Policy for TikFollow Manager, a local Windows desktop application.">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="mark">T</span> TikFollow Manager</a>
+      <nav class="site" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article class="doc">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated: December 21, 2026 · Applies to TikFollow Manager 2.0.0 for Windows</p>
+
+        <p>
+          TikFollow Manager ("the app", "we", "us") is a local Windows desktop application.
+          This policy explains what information the app processes and how it is handled.
+        </p>
+
+        <h2>1. Summary</h2>
+        <div class="callout">
+          The app does not operate any server and does not collect, transmit, sell or share
+          personal data with the developer or any third party. All application data is stored
+          only on the user's device.
+        </div>
+
+        <h2>2. Data stored on your device</h2>
+        <p>All of the following is stored locally under <code>%LOCALAPPDATA%\TikFollowManager</code> (or the folder chosen with <code>--data-dir</code>):</p>
+        <ul>
+          <li><strong>Application database</strong> (<code>tikfollow.db</code>): discovered accounts, search keywords, follow / unfollow queues, operation logs, provider capabilities and non-secret settings.</li>
+          <li><strong>Backups</strong> (<code>backups\</code>): local copies of the application database created by the user or automatically before a restore.</li>
+          <li><strong>Exports</strong> (<code>exports\</code>): CSV / JSON files created by the user.</li>
+          <li><strong>Logs</strong> (<code>logs\tikfollow.log</code>): local diagnostic log file. It never contains OAuth tokens, Client Secrets or passwords.</li>
+        </ul>
+
+        <h2>3. TikTok Login Kit and Display API (optional)</h2>
+        <ul>
+          <li>Connecting a TikTok account is entirely optional and requires the user to configure their own TikTok for Developers application (Client Key and Client Secret).</li>
+          <li>Authorization takes place only on TikTok's official website in the user's browser. The app never asks for or stores a TikTok password.</li>
+          <li>The OAuth access token, refresh token, cached own-profile display name / username and the Client Secret are stored locally in <strong>Windows Credential Manager</strong> (service name <code>TikFollowManager</code>). They are never written to the database, logs, exports or backups.</li>
+          <li>When connected, the app calls TikTok's documented official endpoints only: the Login Kit token and revoke endpoints, and the Display API user info endpoint for the <strong>authorized user's own profile</strong> (<code>user.info.basic</code> and optionally <code>user.info.profile</code> / <code>user.info.stats</code>). It does not read other users' profiles.</li>
+          <li>The user can disconnect at any time from Settings; the app revokes the token with TikTok on a best-effort basis and always deletes the locally stored session.</li>
+        </ul>
+
+        <h2>4. Account discovery</h2>
+        <p>
+          Discovery works only on local data files (CSV, JSON or JSONL) explicitly chosen by
+          the user. The app does not browse TikTok, run headless browsers, solve CAPTCHAs,
+          scrape websites or call undocumented APIs. The app does not send discovered data
+          anywhere.
+        </p>
+
+        <h2>5. No analytics, no tracking, no ads</h2>
+        <p>
+          The app contains no analytics, telemetry, crash reporting, advertising or third-party
+          tracking components. It does not require an account with the developer.
+        </p>
+
+        <h2>6. Data sharing</h2>
+        <p>
+          We do not sell, rent or share personal data. The only network communication the app
+          can perform is with TikTok's official API endpoints when the user configures and
+          uses the optional official connector. Exports and backups are created only when the
+          user requests them and remain on the device.
+        </p>
+
+        <h2>7. Data retention and deletion</h2>
+        <ul>
+          <li>Disconnecting the official connector deletes the OAuth tokens and Client Secret from Windows Credential Manager.</li>
+          <li>Backups and exports can be deleted from within the app or from the data folder.</li>
+          <li>Uninstalling the app does not delete your data folder; deleting <code>%LOCALAPPDATA%\TikFollowManager</code> removes all local data permanently.</li>
+        </ul>
+
+        <h2>8. Children</h2>
+        <p>The app is not directed to children under 13 and does not knowingly collect information from children.</p>
+
+        <h2>9. Changes to this policy</h2>
+        <p>Any update to this policy will be published on this page with a new "Last updated" date.</p>
+
+        <h2>10. Contact</h2>
+        <p>For privacy questions, contact: <a href="mailto:meeemooo120@gmail.com">meeemooo120@gmail.com</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 TikFollow Manager · Not affiliated with or endorsed by TikTok.</span>
+      <span>
+        <a href="index.html">Home</a> ·
+        <a href="terms.html">Terms of Service</a> ·
+        <a href="mailto:meeemooo120@gmail.com">Contact</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

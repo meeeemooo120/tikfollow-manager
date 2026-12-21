@@ -1,0 +1,6 @@
+# TikFollow Manager - runtime dependencies (Python 3.12+)
+PySide6>=6.7,<7
+SQLAlchemy>=2.0,<3
+pydantic>=2.7,<3
+pandas>=2.2,<4
+keyring>=25,<26
